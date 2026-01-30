@@ -1,0 +1,7 @@
+
+
+def main -> int
+    var Hello:char* = "Hello World"
+    outf "%d",Hello
+    return 0
+end
